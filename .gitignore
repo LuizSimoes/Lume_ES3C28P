@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+firmware/build/
+firmware/managed_components/
+firmware/sdkconfig.old
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+backups/
+Lume-backups/
+flash.bin
+*.log

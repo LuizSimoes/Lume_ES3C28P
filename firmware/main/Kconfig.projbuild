@@ -1,0 +1,10 @@
+menu "Lume"
+    config LUME_VBUS_SENSE_GPIO
+        int "GPIO de VBUS por circuito externo validado (-1 desativado)"
+        range -1 48
+        default -1
+    config LUME_CHRG_SENSE_GPIO
+        int "GPIO de CHRG por circuito externo validado (-1 desativado)"
+        range -1 48
+        default -1
+endmenu

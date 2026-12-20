@@ -1,0 +1,27 @@
+{
+  "placa": "ES3C28P",
+  "versao": "M2.8",
+  "esp_idf": "5.5.4",
+  "imagens": {
+    "bootloader.bin": {
+      "offset": 0,
+      "tamanho": 20832,
+      "sha256": "79a89373fdc2e53d61dc0ad44b5989304b0c692872e81465545783ee5f311391"
+    },
+    "partition-table.bin": {
+      "offset": 32768,
+      "tamanho": 3072,
+      "sha256": "a3d6c35449e4b0fc6cb360c531a629c4ef159163262265d362321812aa769d8d"
+    },
+    "lume_interface.bin": {
+      "offset": 65536,
+      "tamanho": 1483936,
+      "sha256": "c84b8e2d2f2896737af1717bd6ece0b8e47d6a62bbebb2a13a6319233b3430bb"
+    },
+    "model.bin": {
+      "offset": 4259840,
+      "tamanho": 387703,
+      "sha256": "e9a6f0bbfa0e4b04e31f6ec92352a57c2142bd54b3b11a05382aff06d49e09b5"
+    }
+  }
+}
