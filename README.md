@@ -138,3 +138,28 @@ Os testes de computador não substituem os testes de áudio, touch, rede, bateri
 Não inclua credenciais, arquivos NVS ou backups no Git. A configuração é armazenada na flash da placa. Sem criptografia de flash, acesso físico pode permitir sua leitura. Proteja o dispositivo e os backups.
 
 As bibliotecas e modelos de terceiros mantêm suas licenças e atribuições em `licenses/`.
+
+## ⚠️ Atenção ao consumo do Gemini
+
+O Lume utiliza a API Gemini para transcrever a fala, gerar respostas e sintetizar a voz (TTS).
+
+Cada interação de conversa pode gerar duas chamadas à API, aumentando o consumo da cota e os possíveis custos.
+
+### Como economizar
+
+- Utilize a calculadora por toque.
+- Configure temporizadores diretamente pelo menu.
+- O aviso sonoro do temporizador é gerado localmente.
+- A palavra de ativação “Olá, ESP” é detectada na própria placa.
+
+Essas operações locais não consomem a API Gemini.
+
+### Limites e custos
+
+A síntese de voz (TTS) pode consumir uma cota específica do modelo utilizado. Mesmo poucas conversas podem atingir limites de uso.
+
+Quando a API retorna o erro HTTP 429, o Lume exibe **LIMITE DA API**.
+
+Consulte o painel do Google AI Studio para acompanhar o consumo, os limites e a cobrança aplicável à sua conta.
+
+O firmware não contabiliza custos nem garante gratuidade. As cotas e tarifas dependem do modelo e do plano contratado.
